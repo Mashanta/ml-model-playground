@@ -1,0 +1,155 @@
+{
+  "clustering": {
+    "ari": 0.6201351808870379,
+    "silhouette": 0.45994823920518635,
+    "best_k": 2,
+    "algorithms": [
+      {
+        "name": "K-Means",
+        "clusters": 3,
+        "noise": 0,
+        "silhouette": 0.45994823920518635,
+        "ari": 0.6201351808870379
+      },
+      {
+        "name": "Agglomerative",
+        "clusters": 3,
+        "noise": 0,
+        "silhouette": 0.4466890410285909,
+        "ari": 0.6153229932145449
+      },
+      {
+        "name": "DBSCAN",
+        "clusters": 2,
+        "noise": 4,
+        "silhouette": 0.5216965052515835,
+        "ari": 0.5517553852833211
+      }
+    ],
+    "n_samples": 150
+  },
+  "classification": {
+    "models": [
+      {
+        "name": "Gaussian Naive Bayes",
+        "accuracy": 0.9370629370629371,
+        "precision": 0.9354838709677419,
+        "recall": 0.9666666666666667,
+        "f1": 0.9508196721311475,
+        "roc_auc": 0.9878406708595389,
+        "cv_accuracy": 0.9319288645690834
+      },
+      {
+        "name": "Decision Tree",
+        "accuracy": 0.9440559440559441,
+        "precision": 0.9555555555555556,
+        "recall": 0.9555555555555556,
+        "f1": 0.9555555555555556,
+        "roc_auc": 0.9383647798742139,
+        "cv_accuracy": 0.9271956224350205
+      },
+      {
+        "name": "Logistic Regression",
+        "accuracy": 0.986013986013986,
+        "precision": 0.9888888888888889,
+        "recall": 0.9888888888888889,
+        "f1": 0.9888888888888889,
+        "roc_auc": 0.9976939203354298,
+        "cv_accuracy": 0.9788782489740082
+      },
+      {
+        "name": "SVM (linear)",
+        "accuracy": 0.986013986013986,
+        "precision": 0.9888888888888889,
+        "recall": 0.9888888888888889,
+        "f1": 0.9888888888888889,
+        "roc_auc": 0.9972746331236898,
+        "cv_accuracy": 0.97187414500684
+      },
+      {
+        "name": "Kernel SVM (RBF)",
+        "accuracy": 0.9790209790209791,
+        "precision": 0.9887640449438202,
+        "recall": 0.9777777777777777,
+        "f1": 0.9832402234636871,
+        "roc_auc": 0.9968553459119497,
+        "cv_accuracy": 0.9671409028727771
+      }
+    ],
+    "best": {
+      "name": "Logistic Regression",
+      "accuracy": 0.986013986013986,
+      "precision": 0.9888888888888889,
+      "recall": 0.9888888888888889,
+      "f1": 0.9888888888888889,
+      "roc_auc": 0.9976939203354298,
+      "cv_accuracy": 0.9788782489740082
+    },
+    "n_train": 426,
+    "n_test": 143,
+    "n_features": 30
+  },
+  "kernels": [
+    {
+      "name": "Linear",
+      "kernel": "linear",
+      "C": 1.0,
+      "accuracy": 0.84
+    },
+    {
+      "name": "Polynomial (degree 3)",
+      "kernel": "poly",
+      "degree": 3,
+      "C": 1.0,
+      "accuracy": 0.835
+    },
+    {
+      "name": "RBF (gamma=1)",
+      "kernel": "rbf",
+      "gamma": 1.0,
+      "C": 1.0,
+      "accuracy": 0.935
+    }
+  ],
+  "regression": {
+    "models": [
+      {
+        "name": "Linear Regression",
+        "rmse": 53.369566710321955,
+        "mae": 41.54850685988061,
+        "r2": 0.4849058889476756,
+        "cv_r2": 0.4493507412140687
+      },
+      {
+        "name": "Ridge",
+        "rmse": 53.318239220163626,
+        "mae": 41.507341526057814,
+        "r2": 0.48589618270899726,
+        "cv_r2": 0.4505632894797502
+      },
+      {
+        "name": "Decision Tree (regression)",
+        "rmse": 59.25848818390185,
+        "mae": 46.912473678727544,
+        "r2": 0.3649610466085461,
+        "cv_r2": 0.2665649285148557
+      },
+      {
+        "name": "Kernel SVR (RBF)",
+        "rmse": 51.91663214974255,
+        "mae": 41.362009372030165,
+        "r2": 0.5125700007996192,
+        "cv_r2": 0.40389615822511427
+      }
+    ],
+    "best": {
+      "name": "Kernel SVR (RBF)",
+      "rmse": 51.91663214974255,
+      "mae": 41.362009372030165,
+      "r2": 0.5125700007996192,
+      "cv_r2": 0.40389615822511427
+    },
+    "n_train": 331,
+    "n_test": 111
+  }
+}
